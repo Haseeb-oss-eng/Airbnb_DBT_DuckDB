@@ -1,0 +1,11 @@
+sources:
+    - name: raw
+      database: Airbnb
+      schema: raw
+      tables:
+        - name: listings
+          description: "This table contains the raw Airbnb listings data."
+        - name: bookings
+          description: "This table contains the raw Airbnb bookings data."
+        - name: hosts
+          description: "This table contains the raw Airbnb hosts data."
