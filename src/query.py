@@ -6,6 +6,8 @@ db_path = Path("Airbnb.db")
 
 conn = duckdb.connect(db_path)
 
+#--select table_type, table_name from information_schema.tables where table_schema = 'dbt_schema'
+#--show schemas
 conn.query(f""" 
-SELECT * FROM raw.listings;
+show schemas;
 """).show()

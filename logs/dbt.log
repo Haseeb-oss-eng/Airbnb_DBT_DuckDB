@@ -1,0 +1,72 @@
+[0m19:49:47.288139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161F0B9F380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161EE71CF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161F362FC50>]}
+
+
+============================== 19:49:47.310119 | 4862f1b3-a6a7-49fc-b9bf-3e9b2d24a992 ==============================
+[0m19:49:47.310119 [info ] [MainThread]: Running with dbt=1.12.8
+[0m19:49:47.312803 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\habee\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m19:50:44.528601 [debug] [MainThread]: Starter project path: C:\Users\habee\Documents\Haseeb\Airbnb\venv\Lib\site-packages\dbt\include\starter_project
+[0m19:50:44.840162 [info ] [MainThread]: Setting up your profile.
+[0m19:50:58.214999 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m19:50:58.220195 [info ] [MainThread]: dbt version: 1.12.8
+[0m19:50:58.224242 [info ] [MainThread]: python version: 3.14.6
+[0m19:50:58.242923 [info ] [MainThread]: python path: C:\Users\habee\Documents\Haseeb\Airbnb\venv\Scripts\python.exe
+[0m19:50:58.245609 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m19:50:58.510942 [info ] [MainThread]: Using profiles dir at C:\Users\habee\.dbt
+[0m19:50:58.549411 [info ] [MainThread]: Using profiles.yml file at C:\Users\habee\.dbt\profiles.yml
+[0m19:50:58.597816 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\habee\Documents\Haseeb\Airbnb\dbt_duckdb_project\dbt_project.yml
+[0m19:50:58.647103 [info ] [MainThread]: adapter type: duckdb
+[0m19:50:58.649733 [info ] [MainThread]: adapter version: 1.12.0
+[0m19:50:58.854580 [info ] [MainThread]: Configuration:
+[0m19:50:58.855713 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:50:58.856593 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:50:58.857422 [info ] [MainThread]: Required dependencies:
+[0m19:50:58.858257 [debug] [MainThread]: Executing "git --help"
+[0m19:50:58.956060 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:50:58.956911 [debug] [MainThread]: STDERR: "b''"
+[0m19:50:58.957650 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:50:58.958539 [info ] [MainThread]: Connection:
+[0m19:50:58.959342 [info ] [MainThread]:   database: dev
+[0m19:50:58.960105 [info ] [MainThread]:   schema: main
+[0m19:50:58.960854 [info ] [MainThread]:   path: dev.duckdb
+[0m19:50:58.961621 [info ] [MainThread]:   config_options: None
+[0m19:50:58.962367 [info ] [MainThread]:   extensions: None
+[0m19:50:58.963148 [info ] [MainThread]:   extension_repositories: None
+[0m19:50:58.966557 [info ] [MainThread]:   settings: {}
+[0m19:50:58.974383 [info ] [MainThread]:   external_root: .
+[0m19:50:58.976678 [info ] [MainThread]:   use_credential_provider: None
+[0m19:50:58.977795 [info ] [MainThread]:   attach: None
+[0m19:50:58.979777 [info ] [MainThread]:   filesystems: None
+[0m19:50:58.981812 [info ] [MainThread]:   plugins: None
+[0m19:50:58.983288 [info ] [MainThread]:   disable_transactions: False
+[0m19:50:58.985601 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m19:51:00.119192 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m19:51:00.313029 [debug] [MainThread]: Using duckdb connection "debug"
+[0m19:51:00.313770 [debug] [MainThread]: On debug: select 1 as id
+[0m19:51:00.314303 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:51:00.384825 [debug] [MainThread]: SQL status: OK in 0.070 seconds
+[0m19:51:00.386571 [debug] [MainThread]: On debug: Close
+[0m19:51:00.387936 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m19:51:00.388821 [info ] [MainThread]: [32mAll checks passed![0m
+[0m19:51:00.389768 [info ] [MainThread]: Your new dbt project "dbt_duckdb_project" was created!
+Initialized new project in C:\Users\habee\Documents\Haseeb\Airbnb\dbt_duckdb_project\dbt_duckdb_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:51:00.392017 [debug] [MainThread]: Command `dbt init` succeeded at 19:51:00.391758 after 73.43 seconds
+[0m19:51:00.392693 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m19:51:00.396863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161F348FBB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161F3C47AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161F3470D10>]}
+[0m19:51:00.397699 [debug] [MainThread]: Flushing usage events
+[0m19:51:00.424318 [debug] [MainThread]: An error was encountered while trying to flush usage events
