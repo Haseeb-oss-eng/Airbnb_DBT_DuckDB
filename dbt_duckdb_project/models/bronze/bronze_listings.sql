@@ -1,3 +1,9 @@
-SELECT
+{{ config(materialized='incremental') }}
+
+SELECT 
     *
 FROM {{ source('raw', 'listings') }}
+
+{% if is_incremental() %}
+    WHERE CREATED_AT > (SELECT COALESCE(MAX(CREATED_AT),'1990-01-01') FROM {{ this }} )
+{% endif %}
